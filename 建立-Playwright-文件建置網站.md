@@ -60,18 +60,26 @@
      - community/ambassadors.mdx
 
      - nodejs/docs/*
+     - nodejs/sidebars.js
+     - nodejs/sidebarCommunity.js
      - nodejs/docusaurus.config.ts
-     - nodejs/versioned_sidebars/version-stable-sidebars.json (翻譯 label 屬性即可)
+     - nodejs/versioned_sidebars/version-stable-sidebars.json
 
      - python/docs/*
+     - python/sidebars.js
+     - python/sidebarCommunity.js
      - python/docusaurus.config.ts
      - python/versioned_sidebars/version-stable-sidebars.json
 
      - java/docs/*
+     - java/sidebars.js
+     - java/sidebarCommunity.js
      - java/docusaurus.config.ts
      - java/versioned_sidebars/version-stable-sidebars.json
 
      - dotnet/docs/*
+     - dotnet/sidebars.js
+     - dotnet/sidebarCommunity.js
      - dotnet/docusaurus.config.ts
      - dotnet/versioned_sidebars/version-stable-sidebars.json
 
@@ -79,6 +87,11 @@
 
      ```txt
      幫我找到所有 docusaurus.config.ts 程式，並將文字部分翻譯為 zh-tw
+     ```
+
+     ```txt
+     Find all sidebars.js files and ensure that all "label" property has been completely translated to zh-tw.
+     Find all sidebarCommunity.js files and ensure that all "label" property has been completely translated to zh-tw.
      ```
 
      ```txt
