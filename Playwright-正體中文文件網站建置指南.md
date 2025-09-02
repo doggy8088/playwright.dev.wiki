@@ -1,7 +1,7 @@
 1. 建立容器
 
      ```ps1
-     docker run --name=playwrightdev -it -v playwright.dev:/app -p 3000:3000 --workdir=/app --entrypoint=bash node:20
+     docker run --name=playwrightdev -it -v playwright.dev:/app -p 3000:3000 --workdir=/app --entrypoint=bash node:22
      ```
 
 2. 初始化容器環境
