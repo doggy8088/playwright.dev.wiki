@@ -86,6 +86,10 @@
      提示範本：
 
      ```txt
+     Find all test-runners.mdx files and ensure that all human readable text has been completely translated to zh-tw.
+     ```
+
+     ```txt
      幫我找到所有 docusaurus.config.ts 程式，並將文字部分翻譯為 zh-tw
      ```
 
@@ -131,7 +135,7 @@
      Please double-check all the updated files. Ensure that each paragraph has been completely translated.
      ```
 
-4. 建置文件網站
+4. 本機測試文件網站
 
      ```sh
      # 在本機預覽文件網站 (Port 3000)
@@ -146,22 +150,30 @@
      npm run start-java
      npm run start-python
 
-     # 編譯文件網站，會輸出到 /app/playwright.dev/build 目錄下
-     # 若有連結錯誤，可以在這時修正錯誤
-     # npm run build
-     npm run build-nodejs
-     npm run build-python
-     npm run build-java
-     npm run build-dotnet
-
-     # 把網站從本機跑起來 (上面每個命令都可以下達這個來測試建置後的結果)
-     npm run serve
+     # 把網站從本機跑起來 (TODO: 此命令無法預覽網站)
+     # npm run serve
 
      # 清空暫存檔
      npm run cleanup
      ```
 
-5. 從本機將容器中的文件複製出來並上傳 GitHub Pages
+5. 建置文件網站
+
+     ```sh
+     # 更新 GitHub Repo 近期的變更
+     git pull --rebase
+
+     # 可一個一個建置，便於發現問題。若有連結錯誤，可以在這時修正錯誤！
+     #npm run build-nodejs
+     #npm run build-python
+     #npm run build-java
+     #npm run build-dotnet
+
+     # 編譯文件網站，會輸出到 /app/playwright.dev/build 目錄下
+     npm run build
+     ```
+
+6. 從本機將容器中的文件複製出來並上傳 GitHub Pages
 
      ```powershell
      function Publish-PlaywrightTw {
@@ -208,7 +220,7 @@
      Publish-PlaywrightTw
      ```
 
-6. 更新文件網站
+7. 更新文件網站
 
     重新進入容器
 
@@ -228,7 +240,7 @@
     git switch main && git br -D zh-tw-250830 && git fetch --all && git switch zh-tw-250830 && npm run build
     ```
 
-7. 檢驗網站是否包含無效的連結
+8. 檢驗網站是否包含無效的連結
 
     ```ps1
     --verbose `
